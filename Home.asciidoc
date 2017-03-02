@@ -1,1 +1,24 @@
 Welcome to the airquality wiki!
+
+
+
+
+
+Installation
+
+RaspberryPi v2 or v3
+
+MicroSD card
+Install os:
+* Dexter industry Jessie image
+* Raspbian
+
+At first run
+* Expand image size to fit the SD size
+* network access configuration
+* keyboard
+* Local time
+* hardening
+
+Get the application
+* From Github for now
