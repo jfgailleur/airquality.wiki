@@ -4,16 +4,18 @@ Welcome to the airquality wiki!
 
 
 
-h1 Installation
-
+= Installation
+== Hardware
 RaspberryPi v2 or v3
+GrovePi hat
+Sensors
 
-MicroSD card
+== MicroSD card
 Install os:
 * Dexter industry Jessie image
 * Raspbian
 
-At first run
+== At first run
 * Expand image size to fit the SD size
 * network access configuration
 * keyboard
