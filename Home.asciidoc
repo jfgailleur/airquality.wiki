@@ -17,10 +17,20 @@ Install os:
 
 == At first run
 * Expand image size to fit the SD size
+
+Configuration
 * network access configuration
 * keyboard
 * Local time
-* hardening
+
+Software Package
+* GrovePi python library
+
+For Dev (if required)
+* Chromium
+* Atom
+
+Hardening
 
 == AirQuality Application
 Get the application
