@@ -23,6 +23,24 @@ http://support.initialstate.com/knowledgebase/articles/590085-how-to-stream-even
 
 
 # To investigate
+https://www.intorobotics.com/complete-list-of-best-iot-platforms/
+
+## freeboard.io
+https://freeboard.io
+
+## thinger.io
 https://thinger.io/
 How to send event from RaspberryPi: https://github.com/thinger-io/Docs/tree/gh-pages/linux
 
+# Big Players
+## Amazon
+
+## Google
+
+## IBM
+https://www.ibm.com/internet-of-things/platform/watson-iot-platform/
+Based on BlueMix
+
+## SAP
+https://www.sap.com/canada/product/technology-platform/iot-platform-cloud.html
+https://www.sap.com/solution/internet-of-things/iot-platform.html
