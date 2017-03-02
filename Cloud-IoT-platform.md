@@ -27,6 +27,8 @@ https://www.intorobotics.com/complete-list-of-best-iot-platforms/
 
 ## freeboard.io
 https://freeboard.io
+Example using dweet.io
+http://helloraspberrypi.blogspot.ca/2015/04/iot-at-dweetio-python-on-rpi-2-to-send.html
 
 ## thinger.io
 https://thinger.io/
