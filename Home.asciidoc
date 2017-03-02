@@ -4,7 +4,7 @@ Welcome to the airquality wiki!
 
 
 
-Installation
+h1 Installation
 
 RaspberryPi v2 or v3
 
