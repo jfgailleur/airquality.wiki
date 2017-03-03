@@ -15,11 +15,19 @@ MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. I
 # Current evaluation
 ## InitialState.com
 Online storage and graphs
-Pro: easy to stream data from python code (Streamer package)
-Con: not free, cannot share public dashboard (or has to be on the highest tier)
+Pro: easy to stream data from python code (Streamer package), store event data for long time (if I got it right)
+Con: not free yet store event data, cannot share public dashboard (or has to be on the highest tier)
 Online storage and graphs
 https://github.com/InitialState/grovepi/wiki
 http://support.initialstate.com/knowledgebase/articles/590085-how-to-stream-events-in-python
+
+## freeboard.io
+https://freeboard.io
+Example using dweet.io
+Pro: very easy to use (at least with dweet.io), push JSON docs, public shared boards 
+Con: have to pay to capture event history (an can keep only one month back)
+http://helloraspberrypi.blogspot.ca/2015/04/iot-at-dweetio-python-on-rpi-2-to-send.html
+library python for dweet.io: https://github.com/bliti/pydweet
 
 
 # To investigate
@@ -29,11 +37,6 @@ https://www.intorobotics.com/complete-list-of-best-iot-platforms/
 http://docs.allthingstalk.com/tutorials/setup-raspberry-pi-rapid-development-kit/
 
 
-## freeboard.io
-https://freeboard.io
-Example using dweet.io
-http://helloraspberrypi.blogspot.ca/2015/04/iot-at-dweetio-python-on-rpi-2-to-send.html
-library python for dweet.io: https://github.com/bliti/pydweet
 
 ## thinger.io
 https://thinger.io/
