@@ -72,7 +72,7 @@ Mainly detects harmful gases such as carbon monoxide, alcohol, acetone, thinner,
 It cannot output specific data to describe target gases' concentrations quantitatively.
 Type: analog port 
 
-### [MQ2 sensor] (http://wiki.seeed.cc/Grove-Gas_Sensor-MQ2/)
+### [Combustibel gases (aka MQ2 sensor)] (http://wiki.seeed.cc/Grove-Gas_Sensor-MQ2/)
 Combustible gas and smoke (H2, LPG, CH4, CO, Alcohol, Smoke or Propane)
 200-10000 ppm
 Type: analog port 
@@ -82,7 +82,7 @@ Infrared CO2 sensor, measurement range from 0-20000 PPM
 400 is the average on earth [source] (https://en.wikipedia.org/wiki/Carbon_dioxide_in_Earth's_atmosphere)
 Type: digital port on serial
 
-## [Dust sensor] (http://wiki.seeed.cc/Grove-Dust_Sensor/, "Dust Sensor Seeed Wiki")
+## [Particules (aka Dust) sensor] (http://wiki.seeed.cc/Grove-Dust_Sensor/, "Dust Sensor Seeed Wiki")
 Detectable range of concentration 0 ~ 8000 pcs/0.01cf
 
 # Other Gas Sensors (not used)
