@@ -1,6 +1,7 @@
 Welcome to the air quality monitoring project
 
 Current prototype with the 7 inches RaspberryPi touchscreen with French localisation.
+
 ![](http://i68.tinypic.com/11sdno8.jpg)
 
 # Introduction
@@ -40,7 +41,7 @@ Our first prototype using a RaspberryPi platform with GrovePi and Grove sensors.
 ## Air Quality Monitoring Application
 Program written in Python with repository in GitHub
 
-For the science project we use:
+For the science fair project we use:
 * aqev.py: main program using Tkinter for the user interface (GUI Python defacto framework) and InitialState.com as the IoT and Analytics online platform
 * grove_sensor_oo_lib.py: object oriented encapsulation of the grove sensors, with a tentative to smooth the values of the data to avoid false positive
 * grove_co2_lib.py: library to access the CO2 sensor on the serial port of the Raspberry
@@ -66,6 +67,7 @@ Would be nice to have a power on/off hard button.
 
 ## Online storage and reporting (IoT Platform)
 Currently using InitialState.com - no public dashboard :(
+
 ![](http://i63.tinypic.com/3346vlx.png)
 
 
