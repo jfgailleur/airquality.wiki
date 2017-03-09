@@ -1,7 +1,7 @@
 Welcome to the air quality monitoring project
 
 Current prototype with the 7 inches RaspberryPi touchscreen with French localisation.
-
+![](https://k9xe9a-dm2305.files.1drv.com/y3m5Tisk41Vw4u_utMktb6zzWMecSgnUYvOPj6akqDp-DOhSxBSXiRxT98ywCFsAaCDp1EPFvT-RJw9DeLrLGqN83U6swLwmSW3coHik0B3CBAJyZPcJBZ3u9kYsRO2bpICqMggXeSyJyaAEgyeMxD3mp9NICNI__-poce0iVQZRsg/IMG_2478.JPG)
 ![](https://www.dropbox.com/s/jzo86gi2jruarss/aqreading_fr.JPG)
 
 # Introduction
