@@ -1,8 +1,8 @@
 Welcome to the air quality monitoring project
 
-Example with the 7 inches RaspberryPi touchscreen with French localisation.
+Current prototype with the 7 inches RaspberryPi touchscreen with French localisation.
 
-
+![](https://www.dropbox.com/s/jzo86gi2jruarss/aqreading_fr.JPG)
 
 # Introduction
 Air quality is defined by 1) gases and 2) particules.
