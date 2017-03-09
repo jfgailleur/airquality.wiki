@@ -18,10 +18,21 @@ For our air quality monitoring system, we won't be able to mesure this exact ind
 * Sensors and Actuators using Grove Standards
 * MicroSD card, at least 8GB
 
+## Power
+* on socket AC/DC adaptor 5V 2A
+* portable: Lipo battery 5v 10A, plus lipo usb charger plus solar panel 5V, 2W or 3W
+
 ## OS
 OS: Dexter Industry Jessie latest version (the Dexter version contains the drivers for the GrovePi hat)
 Not tested, but should also be able to use Raspbian Jessie
 Dexter GrovePi libraries
+
+## At first run
+* Expand image size to fit the SD size
+* Configuration: network access configuration, keyboard, Local time...
+* Install Software Package: GrovePi python library
+* For Dev (if required): Chromium, Atom editor
+* Hardening for security
 
 ## Air Quality Monitoring Application
 Program written in Python with repository in GitHub
@@ -61,21 +72,24 @@ Mainly detects harmful gases such as carbon monoxide, alcohol, acetone, thinner,
 It cannot output specific data to describe target gases' concentrations quantitatively.
 Type: analog port 
 
-# Not used available other Gas Sensors
-
-### [HCHO sensor] (http://wiki.seeed.cc/Grove-HCHO_Sensor/)
-Target gases: HCHO, Benzene, Toluene, Alcohol
-Concentration of VOC gas in the air.
+### [MQ2 sensor] (http://wiki.seeed.cc/Grove-Gas_Sensor-MQ2/)
+Combustible gas and smoke (H2, LPG, CH4, CO, Alcohol, Smoke or Propane)
+200-10000 ppm
 Type: analog port 
 
 ### [CO2 sensor] (http://wiki.seeed.cc/Grove-CO2_Sensor/)
 Infrared CO2 sensor, measurement range from 0-20000 PPM
 400 is the average on earth [source] (https://en.wikipedia.org/wiki/Carbon_dioxide_in_Earth's_atmosphere)
-Type: digital port 
+Type: digital port on serial
 
-### [MQ2 sensor] (http://wiki.seeed.cc/Grove-Gas_Sensor-MQ2/)
-Combustible gas and smoke (H2, LPG, CH4, CO, Alcohol, Smoke or Propane)
-200-10000 ppm
+## [Dust sensor] (http://wiki.seeed.cc/Grove-Dust_Sensor/, "Dust Sensor Seeed Wiki")
+Detectable range of concentration 0 ~ 8000 pcs/0.01cf
+
+# Other Gas Sensors (not used)
+
+### [HCHO sensor] (http://wiki.seeed.cc/Grove-HCHO_Sensor/)
+Target gases: HCHO, Benzene, Toluene, Alcohol
+Concentration of VOC gas in the air.
 Type: analog port 
 
 ### [MQ9 sensor] (http://wiki.seeed.cc/Grove-Gas_Sensor-MQ9/)
@@ -83,41 +97,8 @@ LPG, CO, CH4
 200-10000 ppm
 Type: analog port 
 
-## [Dust sensor] (http://wiki.seeed.cc/Grove-Dust_Sensor/, "Dust Sensor Seeed Wiki")
-Detectable range of concentration 0 ~ 8000 pcs/0.01cf
 
-## Other sensors
 ### Temperature and humidity Sensor
 
-### GPS sensor if portable
+### GPS sensor for tracking location of portable system
 
-## Power
-* on socket AC/DC adaptor 5V 2A
-* portable: Lipo battery 5v 10A, plus lipo usb charger plus solar panel 5V, 2W or 3W
-
-
-
-
-
-
-## At first run
-* Expand image size to fit the SD size
-
-Configuration
-* network access configuration
-* keyboard
-* Local time
-...
-
-Software Package
-* GrovePi python library
-
-For Dev (if required)
-* Chromium
-* Atom
-
-Hardening
-
-== AirQuality Application
-Get the application
-* From Github for now
