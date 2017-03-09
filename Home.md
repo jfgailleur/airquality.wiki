@@ -1,65 +1,66 @@
 Welcome to the air quality monitoring project
 
-## Introduction
+Example with the 7 inches RaspberryPi touchscreen with French localisation.
+
+
+
+# Introduction
 Air quality is defined by 1) gases and 2) particules.
 There is an air quality index with some variant by countries.
 https://en.wikipedia.org/wiki/Air_Quality_Health_Index_(Canada)
+For our air quality monitoring system, we won't be able to mesure this exact index, as it requires expensive captors to mesure for example ozone. However we can get a good qualitative information with several sensors.
 
+# RaspberryPi platform
 
-## RaspberryPi platform
-
-# Hardware
+## Hardware
 * if concerned about power, use v2 model B (or even model A)
 * Faster, less concerns about consumption v3, model B with integrated WIFI 
-* Sensors and Actuators using Grove Standards
 * Grove interface using [GrovePi board] (https://www.dexterindustries.com/grovepi/) from Dexter Industies
+* Sensors and Actuators using Grove Standards
 * MicroSD card, at least 8GB
 
-# OS
+## OS
 OS: Dexter Industry Jessie latest version (the Dexter version contains the drivers for the GrovePi hat)
 Not tested, but should also be able to use Raspbian Jessie
 Dexter GrovePi libraries
 
-
-
-# Air Quality Monitoring Application
+## Air Quality Monitoring Application
 Program written in Python with repository in GitHub
+For the science project we use:
+* aqev.py: main program using Tkinter for the user interface (GUI Python defacto framework) and InitialState.com as the IoT and Analytics online platform
+* grove_sensor_oo_lib.py: object oriented encapsulation of the grove sensors, with a tentative to smooth the values of the data to avoid false positive
+* grove_co2_lib.py: library to access the CO2 sensor on the serial port of the Raspberry
 
-
-## Initial Configuration and Update
-In a separate thread of the main one, so it's not blocking
-1) If can connect to the Internet, 
-* send self identification (unique identifer)
-* ask for new configuration and update if necassary
-* ask for new code and update itself if necessary
-Considerations:
-- configuration or code update first?
-- security to ensure integrity, and avoid man in the middle attack, SSL and more
-2) if cannot connect, scan wifi, try to connect to the open ones
-3) if still cannot connect, ask for connecting
-
-## Local Data storage
-DB, e.g. SQL lite or flat files direct
-Important to have a rotating buffer, i.e. when there is no more space, it writers 
+## Data storage
+For now, data are stored directly on the InitialState.com IoT platform
+For using a local, we could use a small DB such as SQL lite or direct flat files CSV  
+For local storage, it is important to have a rotating buffer, i.e. when there is no more space, it overwrite the oldest entries
 
 ## Human inputs/outputs
-Human inputs: 
-* E.g. Power on/off, start/stop measuring, enable/disable sending to Internet platform, enable/disable recording on local file 
-* low cost and low consumption: Grove buttons
-* otherwise: touch screen LCD with software buttons
-Human outputs:
-* E.g. informing current operations, display what are the current 
-* low cost and low consumption: leds, or small screens like two lines small grove LCD
-* otherwise: touch screen LCD with programming in TKinter (GUI python defacto framework)
+Implemented using a touchscreen with a Graphical User Interface: 
+* start/stop measuring
+* Quit the application
+* Display of the latest data captured for each sensors
+* seconds before the next measure
+To do (nice to have):
+* enable/disable sending to Internet platform
+* enable/disable recording on local file 
+
+For a low cost and low consumption, version it could be using some Grove buttons, with leds, or small screens like two lines small grove LCD
+
+Would be nice to have a power on/off hard button.
 
 ## Online storage and reporting (Iot Platform)
 Currently using InitialState.com
 
-## Gas Sensors
-### [Air quality sensor] (http://wiki.seeed.cc/Grove-Air_Quality_Sensor_v1.3/) 
+# Gas Sensors
+There are multiple ones, we focus on a) harmful gaz, b) 
+### [Harmful gases] (http://wiki.seeed.cc/Grove-Air_Quality_Sensor_v1.3/) 
 Mainly detects harmful gases such as carbon monoxide, alcohol, acetone, thinner, formaldehyde. 
 It cannot output specific data to describe target gases' concentrations quantitatively.
 Type: analog port 
+
+# Not used available other Gas Sensors
 
 ### [HCHO sensor] (http://wiki.seeed.cc/Grove-HCHO_Sensor/)
 Target gases: HCHO, Benzene, Toluene, Alcohol
@@ -72,7 +73,7 @@ Infrared CO2 sensor, measurement range from 0-20000 PPM
 Type: digital port 
 
 ### [MQ2 sensor] (http://wiki.seeed.cc/Grove-Gas_Sensor-MQ2/)
-H2, LPG, CH4, CO, Alcohol, Smoke or Propane
+Combustible gas and smoke (H2, LPG, CH4, CO, Alcohol, Smoke or Propane)
 200-10000 ppm
 Type: analog port 
 
