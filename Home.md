@@ -5,16 +5,19 @@ Current prototype with the 7 inches RaspberryPi touchscreen with French localisa
 
 # Introduction
 Air quality is defined by 1) gases and 2) particules.
-There is an air quality index with some variant by countries.
-https://en.wikipedia.org/wiki/Air_Quality_Health_Index_(Canada)
+
+There is an air quality index with some variant by countries. https://en.wikipedia.org/wiki/Air_Quality_Health_Index_(Canada)
+
 For our air quality monitoring system, we won't be able to mesure this exact index, as it requires expensive captors to mesure for example ozone. However we can get a good qualitative information with several sensors.
+
+Our first prototype using a RaspberryPi platform with GrovePi and Grove sensors.
 
 # RaspberryPi platform
 
 ## Hardware
 * if concerned about power, use v2 model B (or even model A)
 * Faster, less concerns about consumption v3, model B with integrated WIFI 
-* Grove interface using [GrovePi board] (https://www.dexterindustries.com/grovepi/) from Dexter Industies
+* Grove interface using [GrovePi board] (https://www.dexterindustries.com/grovepi/) from Dexter Industries
 * Sensors and Actuators using Grove Standards
 * MicroSD card, at least 8GB
 
