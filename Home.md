@@ -5,7 +5,7 @@ Current prototype with the 7 inches RaspberryPi touchscreen with French localisa
 ![](http://i68.tinypic.com/11sdno8.jpg)
 
 # Introduction
-Air quality is defined by 1) gases and 2) particules.
+Air quality is characterized by 1) Gases and 2) Particulate Matter concentrations.
 
 There is an air quality index with some variant by countries. https://en.wikipedia.org/wiki/Air_Quality_Health_Index_(Canada)
 
@@ -94,6 +94,7 @@ Infrared CO2 sensor, measurement range from 0-20000 PPM
 
 Type: digital port on serial
 
+# Particulate Matter
 ## [Particulate Matter (aka Dust) sensor] (http://wiki.seeed.cc/Grove-Dust_Sensor/, "Dust Sensor Seeed Wiki")
 
 [Particulate Matter (PM)] (https://en.wikipedia.org/wiki/Particulates)
