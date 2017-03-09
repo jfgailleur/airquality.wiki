@@ -49,8 +49,10 @@ For a low cost and low consumption, version it could be using some Grove buttons
 
 Would be nice to have a power on/off hard button.
 
-## Online storage and reporting (Iot Platform)
-Currently using InitialState.com
+## Online storage and reporting (IoT Platform)
+Currently using InitialState.com (no public dashboard :(
+![](http://i63.tinypic.com/3346vlx.png)
+
 
 # Gas Sensors
 There are multiple ones, we focus on a) harmful gaz, b) 
