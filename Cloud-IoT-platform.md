@@ -29,6 +29,10 @@ Con: have to pay to capture event history (an can keep only one month back)
 http://helloraspberrypi.blogspot.ca/2015/04/iot-at-dweetio-python-on-rpi-2-to-send.html
 library python for dweet.io: https://github.com/bliti/pydweet
 
+# to investigate from magpi March 2017
+Particule Cloud
+Cayenne
+Resign.io
 
 # To investigate
 https://www.intorobotics.com/complete-list-of-best-iot-platforms/
