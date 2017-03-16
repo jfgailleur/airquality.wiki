@@ -2,9 +2,9 @@ http://techedemic.com/2014/08/04/raspberry-pi-disable-screensaver-blank-screen/
 
 `sudo nano /etc/X11/xinit/xinitrc`
 Edit the /etc/X11/xinit/xinitrc file and add the following three lines at the bottom of the file
-xset s off # don't activate screensaver
-xset -dpms # disable DPMS (Energy Star) feature
-xset s noblank # don't blank the video device
+    xset s off # don't activate screensaver
+    xset -dpms # disable DPMS (Energy Star) feature
+    xset s noblank # don't blank the video device
 
 http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/screensaver
 
