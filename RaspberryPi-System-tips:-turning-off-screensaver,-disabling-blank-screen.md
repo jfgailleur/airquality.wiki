@@ -11,8 +11,9 @@ http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/screensaver
 `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`  
 Comment out the screensaver line, e.g.:  
 >#@xscreensaver -no-splash  
+
 Then add these lines:  
-#Disable screensaver:  
+>#Disable screensaver:  
 >@xset s noblank  
 >@xset s off  
 >@xset -dpms  
