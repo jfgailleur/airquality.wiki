@@ -23,8 +23,10 @@ https://kivy.org/#home
 Working on RaspberryPi: https://www.youtube.com/watch?v=NVM09gaX6pQ
 
 # Electron
-https://electron.atom.io/  
-Framework from github used for example to build Atom (which is available on RaspberryPi)
+https://electron.atom.io  
+
+Framework from github used for example to build Atom (which is available on RaspberryPi)  
+Example of use on Raspberrypi https://www.hackster.io/craig-mulligan/electron-on-raspberry-pi-c8bce1  
 
 # Tkinter 
 Based on xwindows widgets, 80s look and feel - not sexy!  
