@@ -1,25 +1,34 @@
+Here are a list of some framework to build usable with slick design desktop applications on the Raspberry Pi
+My requirements:
+* Open source
+* Large community
+* Enable slick design
+* Support touch screen
+* could be easily updated from the Internet
 
-# Tkinter
-
-embedding plot into tkinter app + changing main windows
-https://pythonprogramming.net/how-to-embed-matplotlib-graph-tkinter-gui/
-https://www.youtube.com/playlist?list=PLQVvvaa0QuDclKx-QpC9wntnURXVJqLyk
-
-Using grid
-http://www.openbookproject.net/py4fun/gui/tkPhone.py
-
-simple template
-http://pastebin.com/8jmF4h1m
-
-Lot of good examples
-http://docstore.mik.ua/orelly/other/python2/1.8.htm
+# React 
+The rising kid taking over mobile app UI with React Native and Web development.  
+Researching for now...  
+https://github.com/keithpops/jeoparty  
+https://github.com/deepsyx/home-automation
+e.g. https://goo.gl/1zXXap
 
 # Kivy
 cross platform for touch screen
 https://kivy.org/#home
 Working on RaspberryPi: https://www.youtube.com/watch?v=NVM09gaX6pQ
 
-
 # Electron
 https://electron.atom.io/
+Framework from github used for example to build Atom (which is available on RaspberryPi)
+
+# Tkinter 
+Based on xwindows widgets, 80s look and feel - not sexy!
+
+Embedding plot into tkinter app + changing main windows  
+https://pythonprogramming.net/how-to-embed-matplotlib-graph-tkinter-gui/  
+https://www.youtube.com/playlist?list=PLQVvvaa0QuDclKx-QpC9wntnURXVJqLyk  
+Using grid http://www.openbookproject.net/py4fun/gui/tkPhone.py  
+Simple template http://pastebin.com/8jmF4h1m  
+Lot of good examples http://docstore.mik.ua/orelly/other/python2/1.8.htm  
 
