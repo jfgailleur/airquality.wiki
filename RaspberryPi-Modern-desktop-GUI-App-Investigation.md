@@ -1,3 +1,5 @@
+Tiny to this page: https://tinyurl.com/kdas9zd  
+# Requirements
 Here are a list of some framework to build usable with slick design desktop applications on the Raspberry Pi.  
 My requirements:
 * Run on Unix based OS (i.e. Linux, i.e. Raspbian)
@@ -11,10 +13,9 @@ My requirements:
 
 # React 
 The rising kid taking over mobile app UI with React Native and Web development.  
-Researching for now...  
 https://github.com/keithpops/jeoparty  
 https://github.com/deepsyx/home-automation
-e.g. https://goo.gl/1zXXap
+Google search https://goo.gl/1zXXap
 
 # Kivy
 cross platform for touch screen  
