@@ -17,18 +17,19 @@ https://github.com/deepsyx/home-automation
 e.g. https://goo.gl/1zXXap
 
 # Kivy
-cross platform for touch screen
-https://kivy.org/#home
+cross platform for touch screen  
+https://kivy.org/#home  
 Working on RaspberryPi: https://www.youtube.com/watch?v=NVM09gaX6pQ
 
 # Electron
-https://electron.atom.io/
+https://electron.atom.io/  
 Framework from github used for example to build Atom (which is available on RaspberryPi)
 
 # Tkinter 
-Based on xwindows widgets, 80s look and feel - not sexy!
+Based on xwindows widgets, 80s look and feel - not sexy!  
 
 Embedding plot into tkinter app + changing main windows  
+
 https://pythonprogramming.net/how-to-embed-matplotlib-graph-tkinter-gui/  
 https://www.youtube.com/playlist?list=PLQVvvaa0QuDclKx-QpC9wntnURXVJqLyk  
 Using grid http://www.openbookproject.net/py4fun/gui/tkPhone.py  
