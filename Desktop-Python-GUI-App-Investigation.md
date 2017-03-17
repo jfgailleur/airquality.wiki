@@ -2,9 +2,11 @@ Here are a list of some framework to build usable with slick design desktop appl
 My requirements:
 * Open source
 * Large community
-* Enable slick design
+* Enable modern and slick design
 * Support touch screen
-* could be easily updated from the Internet
+* Could be easily updated from the Internet
+* Can run offline locally (without Internet connection)
+* Can access local H/W, e.g. GPIO
 
 # React 
 The rising kid taking over mobile app UI with React Native and Web development.  
