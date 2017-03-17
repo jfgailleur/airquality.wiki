@@ -1,5 +1,6 @@
 Here are a list of some framework to build usable with slick design desktop applications on the Raspberry Pi.  
 My requirements:
+* Run on Unix based OS (i.e. Linux, i.e. Raspbian)
 * Open source
 * Large community
 * Enable modern and slick design
