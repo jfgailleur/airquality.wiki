@@ -1,4 +1,4 @@
-Here are a list of some framework to build usable with slick design desktop applications on the Raspberry Pi
+Here are a list of some framework to build usable with slick design desktop applications on the Raspberry Pi.  
 My requirements:
 * Open source
 * Large community
