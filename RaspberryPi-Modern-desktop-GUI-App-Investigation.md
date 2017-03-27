@@ -29,6 +29,13 @@ ElectronJS with Raspberry Pi Made Easy As Pie https://resin.io/blog/electronjs-t
 Framework from github used for example to build Atom (which is available on RaspberryPi)  
 Example of use on Raspberrypi https://www.hackster.io/craig-mulligan/electron-on-raspberry-pi-c8bce1  
 
+# Vaadin (Java framework)  
+e.g. http://demo.vaadin.com/charts/#SolidGauge
+Also a fitness tracker example app: https://github.com/vaadin/fitness-tracker-demo
+
+http://www.raspberry-pi-geek.com/Archive/2017/21/Developing-Java-web-applications-using-Vaadin
+https://github.com/iscalik/GPIO_Vaadin_Project
+
 # Tkinter 
 Based on xwindows widgets, 80s look and feel - not sexy!  
 
