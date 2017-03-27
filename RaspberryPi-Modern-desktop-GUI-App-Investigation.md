@@ -24,6 +24,7 @@ Working on RaspberryPi: https://www.youtube.com/watch?v=NVM09gaX6pQ
 
 # Electron
 https://electron.atom.io  
+ElectronJS with Raspberry Pi Made Easy As Pie https://resin.io/blog/electronjs-the-ultimate-guide/  
 
 Framework from github used for example to build Atom (which is available on RaspberryPi)  
 Example of use on Raspberrypi https://www.hackster.io/craig-mulligan/electron-on-raspberry-pi-c8bce1  
