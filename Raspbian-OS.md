@@ -10,10 +10,12 @@ https://www.raspberrypi.org/documentation/installation/installing-images/mac.md
 3) At first run on the Raspberry Pi
 
 - Expand image size to fit the SD size
+sudo raspi-config, advanced settings
 
 - Configuration: network access configuration, keyboard, Local time...
 
 - Install Software Packages, Chromium, Atom editor...
 
 4) Hardening for security (if production system)
+sudo passwd (update password)
 
